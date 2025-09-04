@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>California Hand Wash Clone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Botón hamburguesa -->
+  <div class="menu-toggle">&#9776;</div>
+
+  <!-- Menú lateral -->
+  <nav class="menu">
+    <div class="lang-switch">
+      <button id="lang-en">ENGLISH</button>
+      <button id="lang-es">ESPAÑOL</button>
+    </div>
+    <ul id="menu-list">
+      <!-- Aquí se cargan dinámicamente los ítems -->
+    </ul>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main>
+    <section class="hero">
+      <h1>California Hand Wash</h1>
+      <p>It’s Not Just A Car Wash. It’s An Experience!™</p>
+    </section>
+    <section class="content">
+      <h2>Bienvenido</h2>
+      <p>Este es un clon de práctica del menú de California Hand Wash con selector de idioma y chat flotante.</p>
+    
+      <video autoplay muted loop playsinline>
+        <source src="videocaewash.mov" type="video/mov">
+        Tu navegador no soporta el video.
+      </video>
+    
+    </section>
+  </main>
+
+  
+  <!-- Botón flotante de chat -->
+  <div id="chat-btn">
+    💬
+  </div>
+
+  <!-- Ventana de chat -->
+  <div id="chat-box">
+    <div class="chat-header">
+      <span>Soporte</span>
+      <button id="close-chat">&times;</button>
+    </div>
+    <div class="chat-body">
+      <p>👋 Hola, ¿cómo podemos ayudarte?</p>
+    </div>
+    <div class="chat-footer">
+      <input type="text" id="chat-input" placeholder="Escribe tu mensaje...">
+      <button id="send-btn">➤</button>
+    </div>
+  </div>
+
+
+  <script src="scripts.js"></script>
+</body>
+</html>
